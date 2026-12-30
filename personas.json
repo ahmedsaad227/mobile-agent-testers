@@ -5,8 +5,17 @@
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "malik",
@@ -14,8 +23,17 @@
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
     "goal": "Reach the main feature as fast as possible, skipping optional steps.",
     "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      40.7128,
+      -74.006
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "layla",
@@ -23,8 +41,17 @@
     "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
     "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
     "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "kenji",
@@ -32,8 +59,18 @@
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
     "goal": "Finish the main task in short sessions, leaving the app and coming back.",
     "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
     "id": "grace",
@@ -41,8 +78,18 @@
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
     "goal": "Read every screen and complete one task without zooming.",
     "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "lucia",
@@ -50,8 +97,17 @@
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
     "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
     "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "ravi",
@@ -59,8 +115,17 @@
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
     "goal": "Understand what the app is for and finish one task without English.",
     "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "olga",
@@ -68,8 +133,17 @@
     "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
     "goal": "Go through every settings screen and check that each label fits.",
     "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "felipe",
@@ -77,8 +151,18 @@
     "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
     "goal": "Get to the main feature as fast as possible and use it twice in a row.",
     "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
     "id": "mehmet",
@@ -86,8 +170,17 @@
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
     "goal": "Fill every text field with Turkish characters, emoji and very long text.",
     "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      41.0082,
+      28.9784
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "clara",
@@ -95,8 +188,16 @@
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
     "goal": "Explore the app and judge whether it is worth paying for.",
     "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      48.8566,
+      2.3522
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "jonas",
@@ -104,8 +205,16 @@
     "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
     "goal": "Complete the main task, then try to break it with odd inputs.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
   },
   {
     "id": "noah",
@@ -113,8 +222,16 @@
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "geo": [
+      30.2672,
+      -97.7431
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "yuki",
@@ -122,8 +239,16 @@
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "geo": [
+      34.6937,
+      135.5023
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   },
   {
     "id": "amira",
@@ -131,8 +256,16 @@
     "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
     "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
     "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "mateo",
@@ -140,8 +273,16 @@
     "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
     "goal": "Use the main feature, leave the app in the middle of it, then come back.",
     "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "sven",
@@ -149,8 +290,18 @@
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
     "goal": "Complete one task: every button must stay readable and reachable.",
     "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
+    "geo": [
+      59.3293,
+      18.0686
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "giulia",
@@ -158,8 +309,16 @@
     "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
     "goal": "Read every screen, including the fine print, and check that no text is cut off.",
     "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+    "geo": [
+      41.9028,
+      12.4964
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
   },
   {
     "id": "minjun",
@@ -167,8 +326,16 @@
     "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
     "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
     "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
+    "geo": [
+      37.5665,
+      126.978
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
   },
   {
     "id": "wei",
@@ -176,8 +343,16 @@
     "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
     "goal": "Complete the main task and check translations, dates and number formats.",
     "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
+    "geo": [
+      31.2304,
+      121.4737
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "tom",
@@ -185,8 +360,15 @@
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
     "id": "amelie",
@@ -194,8 +376,15 @@
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
     "goal": "Understand the main offer and compare the options before deciding.",
     "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
   },
   {
     "id": "lena",
@@ -203,8 +392,16 @@
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
     "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
   },
   {
     "id": "arjun",
@@ -212,7 +409,376 @@
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
     "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
     "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "geo": [
+      12.9716,
+      77.5946
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "salma",
+    "platform": "android",
+    "profile": "Commuter, 34, Arabic, small phone with the largest text.",
+    "goal": "With the largest text size, start the automatic scrolling and watch a whole page. Report whether the lines stay readable while it moves, whether it stops before the end of the page, and whether the text is cut.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Small phone, Android 11, 200% font",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 2.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hala",
+    "platform": "android",
+    "profile": "Teacher, 41, Arabic, reads on a moving bus.",
+    "goal": "With the connection dropping in and out, start the automatic scrolling and use it for a minute. Report any stall, error message or page that stops loading, and whether scrolling resumes by itself.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Small phone, Android 11, flaky network",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "nour",
+    "platform": "android",
+    "profile": "Reader, 29, Arabic, flips pages one after another.",
+    "goal": "Open the mushaf, then go forward page by page with the next button, back with the previous button, and by swiping. Go to the last page (604) and check whether going forward from it returns to page 1. Report every page that loads wrong, blank, doubled, or out of order.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "tarek",
+    "platform": "android",
+    "profile": "Student, 22, Arabic, jumps around by surah.",
+    "goal": "Open the index, go to Al-Baqarah, read a page, then go back to the page you were on. Report whether the index jumps to the right page and whether going back returns you where you were.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "mona",
+    "platform": "android",
+    "profile": "Teacher, 38, Arabic, reads on the way to work.",
+    "goal": "Flip through 10 pages in a row by swiping and by the buttons. Report any page that takes long, jumps, shows the previous page for a moment, or lands on a page other than the one the header says.",
+    "locale": "ar-SA",
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "khaled",
+    "platform": "android",
+    "profile": "Engineer, 44, Arabic, reads on a tablet at home.",
+    "goal": "Use the page view on the tablet: flip pages, then judge the layout. Report whether the page stretches, leaves black bands, or is cut at the edges.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "yasmin",
+    "platform": "android",
+    "profile": "Nurse, 33, Arabic, needs the largest text.",
+    "goal": "Set the phone's text size to the largest and flip pages. Report whether the page number, the next/previous buttons and the page header stay readable and reachable, and anything cut off.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13, 200% font",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 2.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hoda",
+    "platform": "android",
+    "profile": "Retired teacher, 61, Arabic, listens while reading.",
+    "goal": "Start the automatic scrolling and leave the phone for a full minute without touching it. Report whether the page moves at all, whether it keeps moving, and where it stops. Then tap the screen once and report whether it stopped.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "omar",
+    "platform": "android",
+    "profile": "Driver, 35, Arabic, reads at night in dark mode.",
+    "goal": "Turn on dark mode, start the automatic scrolling and leave it 30 seconds. Then change the page while it runs. Report whether it keeps running on the new page, stops, or jumps back.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, dark",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "rasheed",
+    "platform": "android",
+    "profile": "Accountant, 47, Arabic, reads with one hand.",
+    "goal": "Start the automatic scrolling, then swipe the page yourself while it is running. Report what happens: does it fight your swipe, stop, double-scroll, or carry on? Then stop it with the control and confirm it stopped.",
+    "locale": "ar-SA",
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "amal",
+    "platform": "android",
+    "profile": "Office worker, 31, Arabic, uses the menu for everything.",
+    "goal": "Open the side menu (the three lines), go into every item in it one by one, and close it again each time. Report any item that does nothing, opens the wrong screen, or leaves the menu stuck open.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ziad",
+    "platform": "android",
+    "profile": "Student, 24, Arabic, reads by juz.",
+    "goal": "Open the index of surahs and the index of juz, pick a juz, then a surah. Report whether the lists are in the right order, whether the numbers are right to left, and whether picking one lands on the right page.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "farida",
+    "platform": "android",
+    "profile": "Doctor, 39, Arabic, uses tafsir and listening.",
+    "goal": "Open a verse's sheet (tap a verse) and try every item in it: tafsir, listen, meanings, share, copy, bookmark. Close the sheet. Report each item that does nothing, opens an empty screen, or cannot be closed.",
+    "locale": "ar-SA",
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12, 200% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 2.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "hassan",
+    "platform": "android",
+    "profile": "Security guard, 40, Arabic, reads at night.",
+    "goal": "In dark mode, open a verse's sheet and use tafsir and listen, then close it. Report contrast problems, unreadable text, and a sheet that will not close or covers the whole screen with no way out.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12, dark",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "dina",
+    "platform": "android",
+    "profile": "Designer, 36, Arabic, reads on a tablet.",
+    "goal": "Open the side menu, the surah index and a verse's sheet on the tablet. Report where each one opens, whether it covers the page, and whether it closes from the same side it opened.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "sherif",
+    "platform": "android",
+    "profile": "Engineer, 27, Arabic, zooms to read tashkeel.",
+    "goal": "Pinch to zoom in on the verses as far as the app allows and read the diacritics. Report whether the marks stay complete at the largest zoom, whether lines break or get cut, and how far it zooms.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "heba",
+    "platform": "android",
+    "profile": "Pharmacist, 30, Arabic, zooms in and out a lot.",
+    "goal": "Zoom in, then zoom back out, and compare with the page as it first looked. Report whether zooming out returns the whole page exactly as it was, or leaves it cropped, shifted or stuck.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "maged",
+    "platform": "android",
+    "profile": "Teacher, 52, Arabic, zooms on long lines.",
+    "goal": "Zoom in on a long line at the top of a page and on one at the bottom. Report whether the line reflows, overflows the frame, or is cut, and whether you can pan to the rest.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 130% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "nadia",
+    "platform": "android",
+    "profile": "Translator, 43, Arabic, large text and zoom together.",
+    "goal": "With the phone's text size at the largest, zoom the page in and out. Report any conflict between the two, any text that overlaps or disappears, and whether the app recovers when you reset the zoom.",
+    "locale": "ar-SA",
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15, 200% font",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 2.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "basel",
+    "platform": "android",
+    "profile": "Architect, 38, Arabic, uses a tablet.",
+    "goal": "Zoom in and pan around a page on the tablet, then reset. Report whether panning is smooth, whether the page drifts or snaps, and whether reset returns to the full page.",
+    "locale": "ar-EG",
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   }
 ]
